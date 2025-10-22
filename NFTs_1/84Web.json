@@ -1,0 +1,25 @@
+{
+  "format": "CHIP-0007",
+  "sensitive_content": false,
+  "name": "DREAMSTAT #84",
+  "description": "This heroine wants to be only yours in .mp4",
+  "series_number": 84,
+  "collection": {
+    "id": "70adde55-3f28-4932-b201-d1cdea67eccc",
+    "name": "DREAMSTAT",
+    "attributes": [
+      {
+        "type": "description",
+        "value": "The collection is designed to meet all your needs in .mp4"
+      },
+      {
+        "type": "icon",
+        "value": "https://raw.githubusercontent.com/drstt1/drs1/refs/heads/main/logo.png"
+      },
+      {
+        "type": "banner",
+        "value": "https://raw.githubusercontent.com/drstt1/drs1/refs/heads/main/baner.png"
+      }
+    ]
+  }
+}
